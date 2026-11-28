@@ -24,7 +24,6 @@ public class StudentService {
     }
 
     public List<Student> getAllStudent(){
-
         return student;
     }
 }
