@@ -2,10 +2,12 @@ package com.spring.StudentApi.service;
 
 
 import com.spring.StudentApi.model.Student;
+import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@Service
 public class StudentService {
 
     private List<Student> student = new ArrayList<>();
