@@ -11,7 +11,9 @@ public class StudentPost {
     @PostMapping("/create")
     public String createStudent(@RequestBody StudentRequest request)
     {
+        System.out.println("Student Created Successfully");
         return "Student created :"+request.getName();
+
     }
 
 }
