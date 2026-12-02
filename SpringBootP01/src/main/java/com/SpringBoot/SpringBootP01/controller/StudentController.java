@@ -19,11 +19,11 @@ public class StudentController {
 //         return "Student id is "+id;
 //     }
 
-//    @GetMapping("/student/search")
-//    public String searchStudent(@RequestParam String course)
-//    {
-//        return "Search students for course: "+course;
-//    }
+    @GetMapping("/student/search")
+    public String searchStudent(@RequestParam String course)
+    {
+        return "Search students for course: "+course;
+    }
 
 
     @GetMapping("/student/{id}")
