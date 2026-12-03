@@ -25,7 +25,7 @@ public class BookController {
         return ResponseEntity.status(HttpStatus.CREATED).body(service.add(book));
     }
 
-    @GetMapping("/all")
+    @GetMapping
     public List<Book> getAllBooking(){
         return service.getAllBooking();
     }
