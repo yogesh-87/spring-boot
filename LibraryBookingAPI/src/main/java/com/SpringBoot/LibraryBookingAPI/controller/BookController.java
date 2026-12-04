@@ -30,8 +30,8 @@ public class BookController {
         return service.getAllBooking();
     }
 
-//    @GetMapping("/{id}")
-//    public Book getOne(@PathVariable int id) {
-//        return service.findById(id);
-//    }
+    @GetMapping("/{id}")
+    public Book getOne(@PathVariable int id) {
+        return service.findById(id);
+    }
 }
