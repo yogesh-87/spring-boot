@@ -20,13 +20,13 @@ public class BookingService {
         return book;
     }
 
-//    public Book findById(int id){
-//        Book book = books.get(id);
-//        if(book == null){
-//            throw new BookNotFoundException("Book Not Found");
-//        }
-//        return book;
-//    }
+    public Book findById(int id){
+        Book book = books.get(id);
+        if(book == null){
+            throw new BookNotFoundException("Book Not Found");
+        }
+        return book;
+    }
 
     public List<Book> getAllBooking(){
         return new ArrayList<>(books.values());
